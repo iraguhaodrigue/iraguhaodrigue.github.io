@@ -2,186 +2,171 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Iraguha Rodrigue | Software developer in Kigali</title>
-<meta name="description" content="Portfolio of Iraguha Rodrigue, software developer in Kigali: APIs, databases, payments and live servers.">
-<meta property="og:title" content="Iraguha Rodrigue | Software developer in Kigali">
-<meta property="og:description" content="APIs, databases, payments and live servers. See my live projects.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Iraguha Rodrigue, backend developer in Kigali</title>
+<meta name="description" content="Iraguha Rodrigue is a backend developer in Kigali. APIs, databases, mobile-money payments and the servers they run on.">
+<meta property="og:title" content="Iraguha Rodrigue, backend developer in Kigali">
+<meta property="og:description" content="APIs, databases, mobile-money payments and the servers they run on.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://iraguhaodrigue.github.io/">
-<meta property="og:image" content="https://iraguhaodrigue.github.io/wamugii.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0c0b'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='16' fill='%23b8f5d0'%3EIR%3C/text%3E%3C/svg%3E">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<meta property="og:image" content="https://iraguhaodrigue.github.io/kento.jpg">
+<link rel="icon" href="icon.svg">
+<link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0b0c0b);--ink:light-dark(#0b0c0b,#f2f5f2);--soft:light-dark(#4c524e,#aeb7b1);--line:light-dark(#0b0c0b,#3b433e);--field:light-dark(#b8f5d0,#12301f);--mint:light-dark(#0b0c0b,#b8f5d0);--btn:light-dark(#0b0c0b,#b8f5d0);--onbtn:light-dark(#fff,#0b0c0b)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:24px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,.big{font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance}
-h2{font-size:clamp(28px,4vw,44px)}h3{font-size:21px;line-height:1.2}
-p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:3px}
-a:focus-visible,button:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
-img{display:block;width:100%;height:auto}
-.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}.in{max-width:1200px;margin:auto}
-.field{background:var(--field)}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;background:var(--btn);color:var(--onbtn);border:2px solid var(--btn);font:600 16px Inter,sans-serif;text-decoration:none;cursor:pointer}
-.btn.o{background:none;color:var(--ink);border-color:var(--ink)}
-.row{display:flex;flex-wrap:wrap;gap:12px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{color-scheme:light;--ink:#15120f;--red:#a2301c;--ash:#625d58;--rule:#d5d2ce;--band:104px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.6 Archivo,Arial,sans-serif;padding-left:var(--band)}
+body::before{content:"";position:absolute;left:0;top:0;width:var(--band);height:100%;background:url(imigongo.svg) 0 0/104px 104px}
+body{position:relative}
+main{max-width:1080px;padding:88px 48px 96px 80px}
+h1,h2,h3{margin:0;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(42px,6.6vw,86px);font-weight:750;font-stretch:118%;letter-spacing:-.025em;line-height:.98}
+h2{font-size:clamp(30px,3.6vw,44px);font-weight:700;font-stretch:112%;letter-spacing:-.015em}
+h3{font-size:22px;font-weight:700;font-stretch:106%;line-height:1.25}
+p{margin:0 0 1em;max-width:62ch}
+a{color:var(--red);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:3px}
+a:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+img{display:block;width:100%;height:auto;border:1px solid var(--rule)}
+.lead{font-size:clamp(21px,2.3vw,28px);line-height:1.42;max-width:31em;margin:36px 0 20px}
+.reach{font-size:20px;margin:28px 0 0}
+.reach a{display:inline-block;margin-right:28px;padding:6px 0}
+article{margin-top:112px}
+article>h2{margin-bottom:6px}
+.where{color:var(--ash);margin-bottom:26px}
+figure{margin:0 0 30px}
+.kit{color:var(--ash);font-size:16px}
+ol.faults{margin:6px 0 1.2em;padding:0 0 0 1.5em;max-width:60ch}
+ol.faults li{padding:5px 0 5px 8px}
+ol.faults li::marker{color:var(--red);font-weight:700}
+.trail{margin:34px 0 34px;max-width:820px}
+.trail svg{display:block;width:100%;height:auto}
+.trail .tall{display:none}
+.side{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:44px;align-items:start}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 44px;margin-top:34px}
+.pair h3{margin:18px 0 8px}
+.pair p{margin-bottom:.6em}
+table{border-collapse:collapse;width:100%;margin-top:26px}
+th,td{text-align:left;vertical-align:top;padding:13px 0;border-top:1px solid var(--rule);font-weight:400}
+th{width:190px;padding-right:24px;color:var(--ash)}
+td b{font-weight:650}
+.end{margin-top:120px}
+.end .addr{font-size:clamp(21px,3.7vw,44px);font-weight:700;font-stretch:108%;letter-spacing:-.015em;margin:22px 0 18px;max-width:none;overflow-wrap:anywhere;line-height:1.2}
+@media(max-width:1000px){:root{--band:64px}body::before{background-size:64px 64px}main{padding:64px 32px 80px 44px}}
+@media(max-width:720px){
+ body{padding-left:0;font-size:17px}
+ body::before{width:100%;height:60px;background-size:60px 60px}
+ main{padding:104px 20px 64px}
+ article{margin-top:80px}.end{margin-top:88px}
+ .side,.pair{grid-template-columns:minmax(0,1fr)}.side{gap:8px}
+ .trail .wide{display:none}.trail .tall{display:block;max-width:300px}
+ th{width:104px;padding-right:14px;font-size:16px}
+}
+@media print{body{padding:0}body::before{display:none}}
 </style>
 </head>
 <body>
+<main>
+<header>
+<h1>Iraguha Rodrigue</h1>
+<p class="lead">I am a backend developer in Kigali. I build the part of an app that people don’t see: the API, the database, the payments, and the server that keeps it running.</p>
+<p>At the moment I work on <a href="#kento">Kento</a>, a food delivery site, and on a <a href="#taxi">taxi booking app</a>. I also lead practical IT labs as a Tutorial Assistant at the University of Kigali.</p>
+<p class="reach"><a href="mailto:iraguharodri3@gmail.com">iraguharodri3@gmail.com</a> <a href="https://github.com/iraguhaodrigue">GitHub</a></p>
+</header>
 
-<style>
-.hero{padding-top:22px}
-nav{display:flex;flex-wrap:wrap;gap:4px 24px;margin-bottom:clamp(28px,5vw,64px);font-weight:600}
-nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}
-nav span{margin-right:auto;padding:10px 0}
-.hg{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,4vw,64px);align-items:center}
-.hero h1{font-size:clamp(38px,5vw,52px)}.hero p{margin:20px 0 28px;font-size:19px;max-width:34ch}
-.shots{position:relative;padding:0 0 26% 0}
-.shot{border:2px solid #0b0c0b;background:#0b0c0b;box-shadow:10px 10px 0 #0b0c0b;display:block}
-.shot b{display:block;color:#fff;font:600 14px/1 Inter,sans-serif;padding:11px 14px}
-.shots .shot:first-child{width:84%}.shots .shot:last-child{position:absolute;right:10px;bottom:10px;width:66%}
-@media(max-width:820px){.hg{grid-template-columns:minmax(0,1fr)}.hero p{max-width:46ch}}
-</style>
-<header class="band field hero"><div class="in">
-<nav><span>Kigali, Rwanda</span><a href="#kento">Kento</a><a href="#taxi">Taxi app</a><a href="#wamugii">WAMUGII</a><a href="#more">More work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
-<div class="hg">
-<div><h1>Iraguha Rodrigue</h1>
-<p>I build APIs, databases and payment systems for web and mobile apps, and I keep them running on live servers.</p>
-<div class="row"><a class="btn" href="#contact">Contact me</a><a class="btn o" href="https://github.com/iraguhaodrigue">GitHub</a></div></div>
-<div class="shots">
-<a class="shot" href="https://kento.rw"><b>kento.rw</b><img src="kento.jpg" width="1552" height="618" alt="Kento home page: food ordering and delivery across Kigali"></a>
-<a class="shot" href="https://wamugii.kento.rw"><b>wamugii.kento.rw</b><img src="wamugii.jpg" width="1520" height="605" alt="WAMUGII home page: web, software, hosting and courses"></a>
-</div></div></div></header>
+<article id="kento">
+<h2>Kento</h2>
+<p class="where">Food ordering and delivery in Kigali, <a href="https://kento.rw">kento.rw</a></p>
+<figure><a href="https://kento.rw"><img src="kento.jpg" width="1552" height="618" alt="Kento home page, with the words Hungry for Fast Food"></a></figure>
+<p>You choose a kitchen, pay with MTN MoMo, Airtel Money or a card, and follow your order.</p>
+<p>Payments were the hardest part. They were failing, so I followed one request all the way from the payment provider to our database. I found four separate faults, one behind the other:</p>
+<ol class="faults">
+<li>The login details on our side and on the provider’s side did not match.</li>
+<li>nginx was dropping request headers that have an underscore in the name.</li>
+<li>Payment messages from the provider needed a second check before we used them.</li>
+<li>Some payment statuses had no match in our code.</li>
+</ol>
+<p>All four are fixed. I also built the delivery fees for each Kigali district and the order emails.</p>
+<p class="kit">Next.js, Supabase, Docker, nginx</p>
+</article>
 
-<style>
-.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px clamp(28px,4vw,64px);align-items:start}
-.two p+p{margin-top:12px}.tools{color:var(--soft)}
-.path{list-style:none;margin:clamp(28px,4vw,48px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:2px solid var(--line)}
-.path li{padding:22px 20px 26px;border-left:2px solid var(--line);position:relative}
-.path li:first-child{border-left:0}
-.path li:not(:last-child)::after{content:"";position:absolute;right:-11px;top:26px;width:18px;height:18px;background:var(--bg);border:2px solid var(--line);border-left:0;border-bottom:0;transform:rotate(45deg);z-index:1}
-.path h3{margin-bottom:14px}.path p{font-size:16px}
-.path .fix{margin-top:14px;padding:10px 12px;background:var(--field);font-weight:600}
-@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}.path{grid-template-columns:minmax(0,1fr)}.path li{border-left:0;border-top:2px solid var(--line)}.path li:first-child{border-top:0}.path li:not(:last-child)::after{right:auto;left:24px;top:auto;bottom:-11px;transform:rotate(135deg)}}
-</style>
-<section class="band" id="kento"><div class="in">
-<div class="two"><h2>Kento: I found four faults that were stopping payments</h2>
-<div><p>Kento is a food ordering and delivery site in Kigali. Customers choose a kitchen, pay with MTN MoMo, Airtel Money or card, and follow their order.</p>
-<p>When payments failed, I followed each request from the payment provider to our database. There was not one fault but four, one behind the other.</p>
-<p class="tools">Next.js, Supabase, Docker, nginx, UrubutoPay. I also built delivery fees by Kigali district and email notifications.</p></div></div>
-<ol class="path">
-<li><h3>Login to the provider</h3><p>The login details on the two sides did not match.</p><p class="fix">Corrected the details</p></li>
-<li><h3>nginx server</h3><p>nginx was dropping request headers that had an underscore in the name.</p><p class="fix">Headers now arrive</p></li>
-<li><h3>Payment message</h3><p>The webhook, the message that says a payment changed, was not checked again.</p><p class="fix">Each one is verified again</p></li>
-<li><h3>Payment status</h3><p>Some statuses from the provider had no match in our system.</p><p class="fix">Statuses are now matched</p></li>
-</ol></div></section>
+<article id="taxi">
+<h2>Taxi booking app</h2>
+<p class="where">Taxis, safari cars and private cars</p>
+<p>Passengers see which drivers are near them, get a fare estimate, book, and follow the car while it comes. This is how the live position reaches them:</p>
+<div class="trail" role="img" aria-label="The driver’s phone sends its GPS position to my server. The server sends it to the passenger’s phone over a WebSocket.">
+<svg class="wide" viewBox="0 0 820 128" font-family="Archivo,Arial,sans-serif" fill="#15120f"><g stroke="#15120f" stroke-width="2"><path d="M22 34H402M430 34H770"/></g><path d="M22 14l20 20-20 20L2 34z" fill="#a2301c"/><path d="M416 14l20 20-20 20-20-20z"/><path d="M790 14l20 20-20 20-20-20z" fill="#a2301c"/><g font-size="19" font-weight="650"><text x="2" y="86">Driver’s phone</text><text x="416" y="86" text-anchor="middle">My FastAPI server</text><text x="810" y="86" text-anchor="end">Passenger’s phone</text></g><g font-size="16" fill="#625d58"><text x="219" y="24" text-anchor="middle">GPS position</text><text x="603" y="24" text-anchor="middle">sent live over a WebSocket</text></g></svg>
+<svg class="tall" viewBox="0 0 300 270" font-family="Archivo,Arial,sans-serif" fill="#15120f"><path d="M22 30V240" stroke="#15120f" stroke-width="2"/><path d="M22 10l18 18-18 18L4 28z" fill="#a2301c"/><path d="M22 116l18 18-18 18-18-18z"/><path d="M22 222l18 18-18 18-18-18z" fill="#a2301c"/><g font-size="18" font-weight="650"><text x="56" y="34">Driver’s phone</text><text x="56" y="140">My FastAPI server</text><text x="56" y="246">Passenger’s phone</text></g><g font-size="16" fill="#625d58"><text x="56" y="87">GPS position</text><text x="56" y="193">sent live over a WebSocket</text></g></svg>
+</div>
+<p>I wrote the backend, with email verification and separate access for passengers, drivers and admins. It is running on a cloud server now, and the mobile app is being prepared for the app stores.</p>
+<p class="kit">Python, FastAPI, React Native, and Next.js for the admin dashboard</p>
+</article>
 
-<style>
-.trip{list-style:none;margin:clamp(28px,4vw,48px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 20px}
-.trip svg{display:block;width:100%;height:auto}.trip h3{margin-top:14px}
-.trip .r{stroke:var(--ink);stroke-width:5;fill:none;stroke-linecap:round}.trip .f{fill:var(--ink)}.trip .k{fill:var(--bg)}
-@media(max-width:700px){.trip{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}}
-</style>
-<section class="band field" id="taxi"><div class="in">
-<div class="two"><h2>A taxi app that shows which drivers are near you</h2>
-<div><p>A booking app for taxis, safari cars and private cars. The app is React Native and the backend is Python (FastAPI).</p>
-<p>The driver’s phone sends its position and the passenger sees it at once over a WebSocket. There is email verification, separate access for passengers, drivers and admins, and a Next.js admin dashboard.</p><p class="tools">The backend is running on a cloud server. The app is being prepared for the app stores.</p></div></div>
-<ol class="trip">
-<li><svg viewBox="0 0 200 130" aria-hidden="true"><circle class="r" cx="100" cy="65" r="52" stroke-dasharray="2 13"/><circle class="f" cx="100" cy="65" r="11"/><g class="f"><rect x="38" y="30" width="30" height="16" rx="5"/><rect x="134" y="44" width="30" height="16" rx="5"/><rect x="112" y="98" width="30" height="16" rx="5"/></g></svg><h3>Find a driver nearby</h3></li>
-<li><svg viewBox="0 0 200 130" aria-hidden="true"><path class="r" d="M34 96C70 96 62 40 100 40S134 82 166 38"/><circle class="f" cx="34" cy="96" r="10"/><circle class="f" cx="166" cy="38" r="10"/><rect class="f" x="78" y="72" width="66" height="34" rx="4"/><text x="111" y="95" text-anchor="middle" class="k" style="font:700 18px 'Space Grotesk',sans-serif">RWF</text></svg><h3>See the fare estimate</h3></li>
-<li><svg viewBox="0 0 200 130" aria-hidden="true"><rect class="f" x="66" y="8" width="68" height="114" rx="11"/><rect class="k" x="73" y="19" width="54" height="84" rx="2"/><path class="r" d="M84 62l12 13 21-26"/><circle class="k" cx="100" cy="112" r="4"/></svg><h3>Book the car</h3></li>
-<li><svg viewBox="0 0 200 130" aria-hidden="true"><path class="r" d="M22 104H178" stroke-dasharray="14 12"/><path class="f" d="M52 86v-20q0-6 6-7l18-3 14-18q3-4 8-4h26q5 0 8 4l12 18 10 3q5 1 5 7v20z"/><path class="k" d="M88 56l10-13h10v13zM114 56V43h9l9 13z"/><circle class="f" cx="78" cy="88" r="13"/><circle class="k" cx="78" cy="88" r="5"/><circle class="f" cx="136" cy="88" r="13"/><circle class="k" cx="136" cy="88" r="5"/></svg><h3>Follow it live on GPS</h3></li>
-</ol></div></section>
+<article id="wamugii">
+<h2>WAMUGII</h2>
+<p class="where">My own platform for technology services, <a href="https://wamugii.kento.rw">wamugii.kento.rw</a></p>
+<div class="side">
+<figure><a href="https://wamugii.kento.rw"><img src="wamugii.jpg" width="1520" height="605" alt="WAMUGII home page"></a></figure>
+<div>
+<p>One system for quotes, projects, invoices with 18% VAT, support tickets and online courses. The courses part has 7 courses and 168 lessons.</p>
+<p>The API has 195 endpoints and 531 automated tests. I started on SQLite and later moved all the data to PostgreSQL.</p>
+<p class="kit">FastAPI, PostgreSQL, Docker</p>
+</div></div>
+</article>
 
-<style>
-.wam{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,4vw,64px);align-items:center}
-.wam .shot{box-shadow:none;border-color:var(--line)}.wam p{margin-top:16px}
-.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0}
-.nums b{display:block;font-size:clamp(34px,4vw,50px)}.nums span{font-size:15px;color:var(--soft)}
-@media(max-width:820px){.wam{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band" id="wamugii"><div class="in wam">
-<a class="shot" href="https://wamugii.kento.rw"><b>wamugii.kento.rw</b><img src="wamugii.jpg" width="1520" height="605" alt="WAMUGII home page"></a>
-<div><h2>WAMUGII: one system for quotes, projects, invoices and courses</h2>
-<p>My own platform for technology services. It has user roles, quotes, projects, invoices with 18% VAT, support tickets, and online courses with certificates.</p>
-<div class="nums"><div><b class="big">195</b><span>API endpoints</span></div><div><b class="big">531</b><span>automated tests</span></div><div><b class="big">168</b><span>lessons in 7 courses</span></div></div>
-<p class="tools">FastAPI, PostgreSQL, Docker. I moved the database from SQLite to PostgreSQL.</p></div>
-</div></section>
+<article id="more">
+<h2>Other work</h2>
+<div class="pair">
+<div><a href="https://alignedhrsetup.rw"><img src="aligned.jpg" width="1520" height="605" alt="Aligned HR home page"></a>
+<h3>Aligned HR</h3>
+<p>A website for an HR consulting company in Kigali, <a href="https://alignedhrsetup.rw">alignedhrsetup.rw</a>. Staff log in to change services, partners and testimonials, and to read messages from the contact form.</p>
+<p class="kit">FastAPI, PostgreSQL, Next.js, Docker</p></div>
+<div><a href="https://kiluva.rw"><img src="kiluva.jpg" width="1520" height="612" alt="KILUVA home page, with a sunset over Rwandan hills"></a>
+<h3>KILUVA</h3>
+<p>A booking site for villas, apartments and cars in Rwanda, <a href="https://kiluva.rw">kiluva.rw</a>. I made the animated home page and set up its Docker deployment.</p>
+<p class="kit">Next.js, TypeScript, Supabase, Docker</p></div>
+<div><h3>Hospital patient monitor</h3>
+<p>I connected a Mindray patient monitor to a medical consultation app, and tested it with the real machine.</p></div>
+<div><h3>Reading handwritten numbers</h3>
+<p>A small neural network that learns to read digits from the MNIST images, in Python and MindSpore.</p></div>
+</div>
+</article>
 
-<style>
-.kil{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:20px clamp(28px,4vw,64px);align-items:center;margin-top:clamp(24px,3vw,40px)}.kil .shot{box-shadow:none}
-.more ul{list-style:none;margin:clamp(28px,4vw,48px) 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(20px,3vw,40px)}
-.more li{padding:20px 0 24px;border-top:2px solid var(--line)}.more h3{margin-bottom:8px}.more .tools{margin-top:8px;font-size:15px}
-@media(max-width:820px){.more ul,.kil{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band field more" id="more"><div class="in">
-<h2>More of my work</h2>
-<div class="kil"><a class="shot" href="https://alignedhrsetup.rw"><b>alignedhrsetup.rw</b><img src="aligned.jpg" width="1520" height="605" alt="Aligned HR home page: HR consulting in Kigali"></a>
-<div><h3>Aligned HR company website</h3><p>A website for an HR consulting firm in Kigali, with its own admin area. Staff log in to change services, partners and testimonials, read contact messages and see page views. The backend has 24 API endpoints.</p><p class="tools">FastAPI, PostgreSQL, Next.js, Docker</p></div></div>
-<div class="kil"><a class="shot" href="https://kiluva.rw"><b>kiluva.rw</b><img src="kiluva.jpg" width="1520" height="612" alt="KILUVA home page: villas, apartments, cars and services in Rwanda"></a>
-<div><h3>KILUVA booking site</h3><p>A site for booking villas, apartments, cars and services in Rwanda. I made the animated home page and set up its Docker deployment.</p><p class="tools">Next.js, TypeScript, Supabase, Docker</p></div></div>
-<ul>
-<li><h3>Hospital patient monitor</h3><p>I connected a Mindray patient monitor to a medical consultation app and got it working with the real machine.</p></li>
-<li><h3>Handwritten number recognition</h3><p>A neural network that learns to read handwritten digits from the MNIST images.</p><p class="tools">Python, MindSpore</p></li>
-</ul></div></section>
+<article id="servers">
+<h2>After the launch</h2>
+<p style="margin-top:20px">I manage two Linux servers with Docker, nginx and Plesk. I look after DNS, HTTPS certificates and database backups, and I have tested that the backups can be restored. I have also moved live websites and their databases from one server to another.</p>
+</article>
 
-<style>
-.inv{background:#0b0c0b;color:#f2f5f2}.inv .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px clamp(28px,5vw,80px)}
-.inv h2{color:#b8f5d0}.inv dl{margin:0;display:grid;gap:18px}.inv dt{font-weight:600}.inv dd{margin:2px 0 0;color:#c3ccc6}
-.inv ul{list-style:none;margin:22px 0 0;padding:0}.inv li{padding:13px 0;border-top:1px solid #3b433e}
-@media(max-width:820px){.inv .in{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band inv" id="skills"><div class="in">
-<div><h2>I look after systems once they are live</h2>
-<ul><li>Two Linux cloud servers with Docker, nginx and Plesk</li><li>Database backups, with restores I have tested</li><li>HTTPS certificates and DNS with Cloudflare</li><li>Websites and databases moved between servers</li></ul></div>
-<dl>
-<div><dt>Backend</dt><dd>Python (FastAPI), Node.js, REST APIs, webhooks, login and role-based access</dd></div>
-<div><dt>Databases</dt><dd>PostgreSQL, MySQL, Supabase</dd></div>
-<div><dt>Web and mobile</dt><dd>JavaScript, TypeScript, React, Next.js, React Native, Flutter</dd></div>
-<div><dt>Servers</dt><dd>Linux, Docker, nginx, Plesk, DigitalOcean, Cloudflare, Git</dd></div>
-<div><dt>Security and data</dt><dd>SOC Analyst and Windows forensics training, scikit-learn</dd></div>
-<div><dt>Languages</dt><dd>English and Kinyarwanda</dd></div>
-</dl></div></section>
+<article id="about">
+<h2>Work and study</h2>
+<table>
+<tr><th scope="row">2026 to now</th><td><b>Tutorial Assistant</b>, University of Kigali</td></tr>
+<tr><th scope="row">2024 to now</th><td><b>Founder and developer</b>, Rodrigue Tech Solution</td></tr>
+<tr><th scope="row">2024 to 2025</th><td><b>IT Officer</b>, NNPTH hospital</td></tr>
+<tr><th scope="row">Studying now</th><td><b>Master’s in Information Technology</b>, University of Kigali</td></tr>
+<tr><th scope="row">2025</th><td><b>BSc (Hons) in Information Systems</b>, University of Rwanda</td></tr>
+<tr><th scope="row">2025</th><td><b>Huawei Seeds for the Future</b>, training in AI, cloud, IoT and 5G</td></tr>
+<tr><th scope="row">2024 to 2025</th><td><b>ThinkCyber certificates</b> in Linux, Python, network research, SOC Analyst and Windows forensics</td></tr>
+</table>
+</article>
 
-<style>
-.exp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(28px,5vw,80px)}
-.exp h2{margin-bottom:22px;font-size:clamp(26px,3vw,34px)}.exp ul{list-style:none;margin:0;padding:0}
-.exp li{padding:14px 0;border-top:2px solid var(--line)}.exp b{display:block}.exp span{color:var(--soft)}
-@media(max-width:820px){.exp{grid-template-columns:minmax(0,1fr)}}
-</style>
-<section class="band"><div class="in exp">
-<div><h2>Work</h2><ul>
-<li><b>Founder and software developer</b><span>Rodrigue Tech Solution, 2024 to now</span></li>
-<li><b>Tutorial Assistant in IT</b><span>University of Kigali, February 2026 to now</span></li>
-<li><b>IT Officer</b><span>NNPTH hospital, 2024 to 2025</span></li></ul></div>
-<div><h2>Study and training</h2><ul>
-<li><b>Master’s in Information Technology, ongoing</b><span>University of Kigali</span></li>
-<li><b>BSc (Hons) in Information Systems, 2025</b><span>University of Rwanda</span></li>
-<li><b>Huawei Seeds for the Future, 2025</b><span>AI, cloud, IoT and 5G training</span></li>
-<li><b>ThinkCyber certificates, 2024 to 2025</b><span>Linux, Python, network research, SOC Analyst, Windows forensics</span></li></ul></div>
-</div></section>
+<article id="tools">
+<h2>What I work with</h2>
+<table>
+<tr><th scope="row">Backend</th><td>Python (FastAPI), Node.js, REST APIs, webhooks, WebSocket</td></tr>
+<tr><th scope="row">Databases</th><td>PostgreSQL, MySQL, Supabase</td></tr>
+<tr><th scope="row">Web and mobile</th><td>JavaScript, TypeScript, React, Next.js, React Native, Flutter</td></tr>
+<tr><th scope="row">Servers</th><td>Linux, Docker, nginx, Plesk, DigitalOcean, Cloudflare, Git</td></tr>
+</table>
+</article>
 
-<style>
-.end h2{margin-bottom:14px}.mail{font:700 clamp(20px,4.4vw,40px)/1.2 "Space Grotesk",sans-serif;margin:22px 0;overflow-wrap:anywhere;max-width:none}
-</style>
-<footer class="band field end" id="contact"><div class="in">
-<h2>Ready for a practical task or an interview</h2>
-<p>I live in Kigali. Write to me and I will show you how any of these systems work.</p>
-<p class="mail" id="mail">iraguharodri3@gmail.com</p>
-<div class="row"><button class="btn" id="copy" type="button">Copy email</button><a class="btn o" href="https://github.com/iraguhaodrigue">github.com/iraguhaodrigue</a></div>
-</div></footer>
-
-<script>{
-const b=document.getElementById('copy');
-b.addEventListener('click',async()=>{
-  try{await navigator.clipboard.writeText('iraguharodri3@gmail.com');b.textContent='Copied'}
-  catch{const r=document.createRange();r.selectNodeContents(document.getElementById('mail'));const s=getSelection();s.removeAllRanges();s.addRange(r);b.textContent='Selected, now copy it'}
-  setTimeout(()=>b.textContent='Copy email',2500);
-});
-}</script>
+<footer class="end" id="contact">
+<h2>Write to me</h2>
+<p class="addr"><a href="mailto:iraguharodri3@gmail.com">iraguharodri3@gmail.com</a></p>
+<p>I live in Kigali and speak English and Kinyarwanda. I am ready for a practical test or an interview.</p>
+</footer>
+</main>
 </body>
 </html>
